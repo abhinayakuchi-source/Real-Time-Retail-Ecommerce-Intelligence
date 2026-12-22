@@ -25,7 +25,7 @@ from config.settings import ConfigError  # noqa: E402
 from src.analytics.anomaly import robust_zscores  # noqa: E402
 from src.analytics.delivery import bucket_summary, state_summary  # noqa: E402
 from src.analytics.forecasting import (  # noqa: E402
-    CANDIDATES, backtest, forecast_future, to_monthly_series,
+    CANDIDATES, backtest, forecast_future, longest_consecutive_run, to_monthly_series,
 )
 from src.common.db import DatabaseError, dispose_engines, get_engine, read_sql  # noqa: E402
 from src.common.logger import get_logger  # noqa: E402
@@ -61,7 +61,7 @@ def main() -> int:
     parser.add_argument("--holdout", type=int, default=6, help="months held out for backtest")
     parser.add_argument("--horizon", type=int, default=3, help="months to forecast")
     parser.add_argument("--min-orders", type=int, default=100,
-                        help="first month with at least this many orders starts the series")
+                        help="a month needs at least this many orders to be used")
     parser.add_argument("--window", type=int, default=28, help="anomaly rolling window (days)")
     parser.add_argument("--threshold", type=float, default=3.5, help="|robust z| threshold")
     args = parser.parse_args()
@@ -82,10 +82,9 @@ def main() -> int:
         daily = read_sql(DAILY_SQL)
         daily["order_date"] = pd.to_datetime(daily["order_date"])
 
-        eligible = monthly.loc[monthly["orders"] >= args.min_orders, "month_start"]
-        if eligible.empty:
-            raise ValueError(f"No month has {args.min_orders}+ orders")
-        monthly = monthly[monthly["month_start"] >= eligible.min()]
+        before = len(monthly)
+        monthly = longest_consecutive_run(monthly, "month_start", "orders", args.min_orders)
+        dropped = before - len(monthly)
         last_day = daily["order_date"].max()
         last_month = monthly["month_start"].max()
         partial = last_day < last_month + pd.offsets.MonthEnd(0)
@@ -96,6 +95,7 @@ def main() -> int:
         section("Series used for forecasting")
         print(f"months                : {len(series)} ({series.index[0]:%Y-%m} to "
               f"{series.index[-1]:%Y-%m})")
+        print(f"months dropped (below --min-orders or outside the longest unbroken run): {dropped}")
         print(f"excluded trailing partial month : {'yes' if partial else 'no'}")
         print("Limitation: fewer than ~3 years of history, so yearly seasonality is not modelled.")
 
@@ -110,7 +110,7 @@ def main() -> int:
 
         fut = forecast_future(series, args.horizon, best)
         section(f"Forecast, next {args.horizon} months (MODEL OUTPUT, not observed data)")
-        print(fut.round(2).to_string(index=False))
+        print(fut.round({"value": 2, "lower_95": 2, "upper_95": 2}).to_string(index=False))
 
         now = datetime.now().replace(microsecond=0)
         actual = pd.DataFrame({"month_start": series.index, "value": series.values,
@@ -150,7 +150,7 @@ def main() -> int:
         if not flagged.empty:
             print("\nFlagged days by orders (check each date before assigning a cause):")
             print(flagged[["order_date", "orders", "robust_z_orders", "direction_orders"]]
-                  .round(2).head(15).to_string(index=False))
+                  .round({"robust_z_orders": 2}).head(15).to_string(index=False))
 
         # ---------- figures ----------
         fig, ax = plt.subplots(figsize=(9, 4))

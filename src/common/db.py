@@ -5,6 +5,7 @@ from contextlib import contextmanager
 from typing import Any, Dict, Iterator, Mapping, Optional
 
 import pandas as pd
+from pandas.errors import DatabaseError as PandasDatabaseError
 from sqlalchemy import create_engine, text
 from sqlalchemy.engine import Connection, Engine
 from sqlalchemy.exc import SQLAlchemyError
@@ -69,8 +70,15 @@ def connection_scope(settings: Optional[Settings] = None) -> Iterator[Connection
 def read_sql(query: str, params: Optional[Mapping[str, Any]] = None,
              settings: Optional[Settings] = None) -> pd.DataFrame:
     """Run a parameterized SELECT and return a DataFrame. Use :name placeholders."""
-    with connection_scope(settings) as conn:
-        return pd.read_sql(text(query), conn, params=dict(params) if params else None)
+    try:
+        with connection_scope(settings) as conn:
+            return pd.read_sql(text(query), conn, params=dict(params) if params else None)
+    except PandasDatabaseError as exc:  # pandas wraps query errors in its own exception type
+        cause = exc.__cause__
+        message = (_describe(cause) if isinstance(cause, SQLAlchemyError)
+                   else str(exc).splitlines()[0])
+        logger.error("Database error: %s", message)
+        raise DatabaseError(message) from None
 
 
 def check_connection(settings: Optional[Settings] = None) -> Dict[str, str]:

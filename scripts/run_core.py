@@ -86,8 +86,15 @@ def main() -> int:
         if not SQL_FILE.is_file():
             raise FileNotFoundError(f"Missing {SQL_FILE}")
         run_id = start_run("run_core")
-        with connection_scope() as conn:  # one transaction: all tables or none
+        view_files = [ROOT / "sql" / "analytics" / name
+                      for name in ("030_views.sql", "040_cohorts.sql")]
+        with connection_scope() as conn:  # one transaction: all tables and views, or none
             conn.exec_driver_sql(SQL_FILE.read_text(encoding="utf-8"))
+            # The rebuild drops analytics views that depend on core tables, so recreate them
+            # here in the same transaction. A failure rolls everything back.
+            for view_file in view_files:
+                if view_file.is_file():
+                    conn.exec_driver_sql(view_file.read_text(encoding="utf-8"))
 
         total = 0
         print(f"{'Core table':<26}{'Rows':>12}")

@@ -1,7 +1,7 @@
 -- CORE layer: star schema built from staging. Full rebuild on every run.
 
 -- ---------- dim_date ----------
-DROP TABLE IF EXISTS core.dim_date;
+DROP TABLE IF EXISTS core.dim_date CASCADE;
 CREATE TABLE core.dim_date AS
 WITH bounds AS (
     SELECT min(d) AS min_d, max(d) AS max_d
@@ -31,7 +31,7 @@ ALTER TABLE core.dim_date ADD PRIMARY KEY (date_key);
 
 -- ---------- dim_customers (one row per customer_unique_id) ----------
 -- Location comes from the customer's most recent order.
-DROP TABLE IF EXISTS core.dim_customers;
+DROP TABLE IF EXISTS core.dim_customers CASCADE;
 CREATE TABLE core.dim_customers AS
 SELECT DISTINCT ON (c.customer_unique_id)
     c.customer_unique_id,
@@ -47,7 +47,7 @@ ALTER TABLE core.dim_customers ADD PRIMARY KEY (customer_unique_id);
 
 -- ---------- dim_products ----------
 -- product_category = English name, else Portuguese name, else 'unknown'.
-DROP TABLE IF EXISTS core.dim_products;
+DROP TABLE IF EXISTS core.dim_products CASCADE;
 CREATE TABLE core.dim_products AS
 SELECT
     p.product_id,
@@ -67,14 +67,14 @@ LEFT JOIN staging.stg_product_category_name_translation t
 ALTER TABLE core.dim_products ADD PRIMARY KEY (product_id);
 
 -- ---------- dim_sellers ----------
-DROP TABLE IF EXISTS core.dim_sellers;
+DROP TABLE IF EXISTS core.dim_sellers CASCADE;
 CREATE TABLE core.dim_sellers AS
 SELECT seller_id, seller_zip_code_prefix, seller_city, seller_state
 FROM staging.stg_sellers;
 ALTER TABLE core.dim_sellers ADD PRIMARY KEY (seller_id);
 
 -- ---------- dim_geolocation ----------
-DROP TABLE IF EXISTS core.dim_geolocation;
+DROP TABLE IF EXISTS core.dim_geolocation CASCADE;
 CREATE TABLE core.dim_geolocation AS
 SELECT geolocation_zip_code_prefix, geolocation_lat, geolocation_lng,
        geolocation_city, geolocation_state
@@ -82,7 +82,7 @@ FROM staging.stg_geolocation;
 ALTER TABLE core.dim_geolocation ADD PRIMARY KEY (geolocation_zip_code_prefix);
 
 -- ---------- fact_orders (grain: order_id) ----------
-DROP TABLE IF EXISTS core.fact_orders;
+DROP TABLE IF EXISTS core.fact_orders CASCADE;
 CREATE TABLE core.fact_orders AS
 WITH items AS (
     SELECT order_id,
@@ -148,7 +148,7 @@ LEFT JOIN rev   r ON r.order_id = o.order_id;
 ALTER TABLE core.fact_orders ADD PRIMARY KEY (order_id);
 
 -- ---------- fact_order_items (grain: order_id + order_item_id) ----------
-DROP TABLE IF EXISTS core.fact_order_items;
+DROP TABLE IF EXISTS core.fact_order_items CASCADE;
 CREATE TABLE core.fact_order_items AS
 SELECT
     i.order_id,
@@ -167,14 +167,14 @@ LEFT JOIN staging.stg_orders o ON o.order_id = i.order_id;
 ALTER TABLE core.fact_order_items ADD PRIMARY KEY (order_id, order_item_id);
 
 -- ---------- fact_payments (grain: order_id + payment_sequential) ----------
-DROP TABLE IF EXISTS core.fact_payments;
+DROP TABLE IF EXISTS core.fact_payments CASCADE;
 CREATE TABLE core.fact_payments AS
 SELECT order_id, payment_sequential, payment_type, payment_installments, payment_value
 FROM staging.stg_order_payments;
 ALTER TABLE core.fact_payments ADD PRIMARY KEY (order_id, payment_sequential);
 
 -- ---------- fact_reviews (grain: review_id + order_id) ----------
-DROP TABLE IF EXISTS core.fact_reviews;
+DROP TABLE IF EXISTS core.fact_reviews CASCADE;
 CREATE TABLE core.fact_reviews AS
 SELECT review_id, order_id, review_score, review_comment_title,
        review_comment_message, review_creation_date, review_answer_timestamp
@@ -182,7 +182,7 @@ FROM staging.stg_order_reviews;
 ALTER TABLE core.fact_reviews ADD PRIMARY KEY (review_id, order_id);
 
 -- ---------- fact_marketing_funnel (grain: mql_id) ----------
-DROP TABLE IF EXISTS core.fact_marketing_funnel;
+DROP TABLE IF EXISTS core.fact_marketing_funnel CASCADE;
 CREATE TABLE core.fact_marketing_funnel AS
 SELECT
     l.mql_id,

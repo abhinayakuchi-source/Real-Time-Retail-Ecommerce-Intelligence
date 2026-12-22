@@ -1,7 +1,7 @@
 import pytest
 
 from config.settings import ConfigError, load_settings
-from src.common.db import DatabaseError, check_connection, dispose_engines, get_engine
+from src.common.db import DatabaseError, check_connection, dispose_engines, get_engine, read_sql
 
 UNREACHABLE = load_settings({
     "DB_HOST": "127.0.0.1", "DB_PORT": "1", "DB_NAME": "x",
@@ -32,3 +32,13 @@ def test_live_connection():
     except (ConfigError, DatabaseError) as exc:
         pytest.skip(f"Database not reachable: {exc}")
     assert info["database"]
+
+
+@pytest.mark.integration
+def test_query_error_becomes_project_database_error():
+    try:
+        check_connection()
+    except (ConfigError, DatabaseError) as exc:
+        pytest.skip(f"Database not reachable: {exc}")
+    with pytest.raises(DatabaseError):
+        read_sql("SELECT * FROM analytics.table_that_does_not_exist_xyz")

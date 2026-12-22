@@ -1,5 +1,5 @@
 from pathlib import Path
-
+import re
 import pytest
 from sqlalchemy import text
 
@@ -68,3 +68,7 @@ def test_revenue_has_no_double_counting():
     finally:
         dispose_engines()
     assert diff == 0
+    def test_core_drops_cascade_so_dependent_views_do_not_block_rebuild():
+     drops = re.findall(r"DROP TABLE IF EXISTS core\.\w+[^;]*;", SQL)
+     assert len(drops) == 10
+     assert all("CASCADE" in d for d in drops)
