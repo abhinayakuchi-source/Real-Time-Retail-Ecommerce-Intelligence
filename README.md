@@ -1,18 +1,93 @@
 # 📊 Real-Time Retail & E-Commerce Intelligence Platform
 
-**Data Analytics Portfolio Project | PostgreSQL · Python · Excel · Power BI · Streamlit**
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/PROJECT-DATA%20ANALYTICS-1565C0?style=for-the-badge](https://img.shields.io/badge/PROJECT-DATA%20ANALYTICS-1565C0?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/STATUS-COMPLETED-2E7D32?style=for-the-badge](https://img.shields.io/badge/STATUS-COMPLETED-2E7D32?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/PYTHON-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/PYTHON-3.11-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/DATABASE-POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/DATABASE-POSTGRESQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)" />
+\</p>
 
-Real-Time Retail & E-Commerce Intelligence is an end-to-end retail analytics platform built on the Olist Brazilian E-Commerce dataset. It takes raw CSV files through a validated PostgreSQL warehouse, a Python analytics layer, an Excel workbook, a Power BI report and a Streamlit application, and it includes a clearly labeled simulated live-order stream.
+\<p align="center">
+&#x20; \<b>An End-to-End Retail Analytics, Business Intelligence and Data Engineering Platform\</b>
+\</p>
 
-The platform combines a layered database design (raw, staging, core, analytics), incremental ETL with data validation, statistical analysis, customer segmentation, forecasting and anomaly detection, with every metric defined once and reused across SQL, Python, Excel, Power BI and the app.
+\<p align="center">
+&#x20; Transforming raw e-commerce data into validated insights, customer intelligence, predictive analytics and interactive business dashboards.
+\</p>
 
-**Developed by:** Abhinaya Kuchi  
-**Project Type:** Individual Data Analytics Portfolio Project  
-**Domain:** Data Analytics, Business Intelligence and Data Engineering
+\<p align="center">
+&#x20; \<a href="[https://github.com/abhinayakuchi-source/Real-Time-Retail-Ecommerce-Intelligence](https://github.com/abhinayakuchi-source/Real-Time-Retail-Ecommerce-Intelligence)">
+&#x20;   \<img src="[https://img.shields.io/badge/🚀\_EXPLORE_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/🚀_EXPLORE_REPOSITORY-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="docs/architecture.md">
+&#x20;   \<img src="[https://img.shields.io/badge/🏗️\_ARCHITECTURE-1565C0?style=for-the-badge](https://img.shields.io/badge/🏗️_ARCHITECTURE-1565C0?style=for-the-badge)" />
+&#x20; \</a>
+&#x20; \<a href="docs/runbook.md">
+&#x20;   \<img src="[https://img.shields.io/badge/📖\_PROJECT_RUNBOOK-00897B?style=for-the-badge](https://img.shields.io/badge/📖_PROJECT_RUNBOOK-00897B?style=for-the-badge)" />
+&#x20; \</a>
+\</p>
 
 ---
 
-## 📌 Table of Contents
+## 👩‍💻 About the Project
+
+**Real-Time Retail & E-Commerce Intelligence** is an end-to-end data analytics platform developed using the Olist Brazilian E-Commerce dataset.
+
+The project transforms raw transactional CSV files into a structured PostgreSQL data warehouse and integrates Python analytics, Excel reporting, Power BI dashboards and a multi-page Streamlit application.
+
+It combines data engineering, business intelligence, statistical analysis, customer segmentation, sales forecasting and anomaly detection within a unified analytics workflow.
+
+The platform also includes a simulated live-order monitoring system to demonstrate how incoming transactions can be monitored through an interactive dashboard.
+
+### Project Information
+
+| Category     | Details                                      |
+| ------------ | -------------------------------------------- |
+| Project Name | Real-Time Retail & E-Commerce Intelligence   |
+| Developer    | Abhinaya Kuchi                               |
+| Project Type | Individual Portfolio Project                 |
+| Domain       | Data Analytics & Business Intelligence       |
+| Dataset      | Brazilian E-Commerce Public Dataset by Olist |
+| Database     | PostgreSQL                                   |
+| Application  | Streamlit                                    |
+| Development  | Local Windows Environment                    |
+| Status       | Completed                                    |
+
+> **Data Transparency:** The project distinguishes historical real-world Olist data, external exchange-rate data, synthetic simulated orders and statistical model outputs. The live monitor displays simulated transactions, not actual live marketplace orders.
+
+---
+
+## 🔗 Explore the Project
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/abhinayakuchi-source/Real-Time-Retail-Ecommerce-Intelligence](https://github.com/abhinayakuchi-source/Real-Time-Retail-Ecommerce-Intelligence)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-View%20Source%20Code-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-View%20Source%20Code-181717?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+&#x20; \<a href="docs/data_dictionary.md">
+&#x20;   \<img src="[https://img.shields.io/badge/Data%20Dictionary-View-1565C0?style=for-the-badge&logo=readthedocs](https://img.shields.io/badge/Data%20Dictionary-View-1565C0?style=for-the-badge\&logo=readthedocs)" />
+&#x20; \</a>
+&#x20; \<a href="docs/results_summary.md">
+&#x20;   \<img src="[https://img.shields.io/badge/Analytics%20Results-Explore-00897B?style=for-the-badge&logo=googlesheets](https://img.shields.io/badge/Analytics%20Results-Explore-00897B?style=for-the-badge\&logo=googlesheets)" />
+&#x20; \</a>
+&#x20; \<a href="docs/hypothesis_results.md">
+&#x20;   \<img src="[https://img.shields.io/badge/Statistical%20Analysis-View-7B1FA2?style=for-the-badge](https://img.shields.io/badge/Statistical%20Analysis-View-7B1FA2?style=for-the-badge)" />
+&#x20; \</a>
+\</p>
+
+| Documentation                                              | Description                                     |
+| ---------------------------------------------------------- | ----------------------------------------------- |
+| [Architecture Documentation](docs/architecture.md)         | Overall platform architecture                   |
+| [Project Runbook](docs/runbook.md)                         | Pipeline execution and operational guide        |
+| [Data Dictionary](docs/data_dictionary.md)                 | Generated database table and column definitions |
+| [Results Summary](docs/results_summary.md)                 | Pipeline-generated analytical results           |
+| [Hypothesis Results](docs/hypothesis_results.md)           | Statistical testing results                     |
+| [Power BI Measures](docs/powerbi/built_report_measures.md) | Implemented DAX measures                        |
+| [Power BI Design](docs/powerbi/model_and_pages.md)         | Extended dashboard design                       |
+| [Excel Guide](docs/excel_power_query.md)                   | Excel and Power Query documentation             |
+
+---
+
+## 📑 Table of Contents
 
 1. [Project Overview](#-project-overview)
 2. [Problem Statement](#-problem-statement)
@@ -21,502 +96,400 @@ The platform combines a layered database design (raw, staging, core, analytics),
 5. [Technology Stack](#-technology-stack)
 6. [System Architecture](#-system-architecture)
 7. [Database Design](#-database-design)
-8. [Analytical Methods and Algorithms](#-analytical-methods-and-algorithms)
-9. [Command and Application Reference](#-command-and-application-reference)
+8. [Analytical Methods](#-analytical-methods-and-algorithms)
+9. [Command Reference](#-command-and-application-reference)
 10. [Project Structure](#-project-structure)
 11. [Installation and Setup](#-installation-and-setup)
-12. [Results Snapshot](#-results-snapshot)
-13. [Screenshots and Figures](#-screenshots-and-figures)
-14. [Deployment](#-deployment)
-15. [Testing and Validation](#-testing-and-validation)
-16. [Security Considerations](#-security-considerations)
+12. [Results and Business Insights](#-results-and-business-insights)
+13. [Screenshots](#-screenshots-and-visualizations)
+14. [Testing and Validation](#-testing-and-validation)
+15. [Security](#-security-considerations)
+16. [Deployment](#-deployment)
 17. [Future Enhancements](#-future-enhancements)
-18. [Limitations and Disclaimer](#-limitations-and-disclaimer)
-19. [Author](#-author)
+18. [Limitations](#-limitations-and-disclaimer)
+19. [About the Developer](#-about-the-developer)
 
 ---
 
 ## 🚀 Project Overview
 
-The platform gives an online marketplace one trustworthy view of sales, customers, products and delivery, plus a way to monitor orders as they arrive.
+The platform provides a unified analytical environment for understanding e-commerce sales, customer purchasing patterns, product performance and delivery efficiency.
 
-Users of the project can load the source data, rebuild every layer with one command, explore interactive dashboards and read generated reports.
+It follows an end-to-end analytics workflow:
 
-Data is organized into four kinds, and each is always labeled:
+- Data extraction from multiple CSV sources.
+- Data validation and cleaning.
+- Incremental ETL processing.
+- PostgreSQL data warehouse development.
+- SQL-based business metric generation.
+- Python statistical and predictive analytics.
+- Customer segmentation and cohort analysis.
+- Excel reporting and Power BI visualization.
+- Interactive Streamlit application development.
+- Simulated transaction monitoring.
 
-- **Real data** – The Olist E-Commerce and Marketing Funnel datasets (CSV files from Kaggle).
-- **External data** – BRL exchange rates from the Frankfurter API (ECB reference rates).
-- **Simulated data** – Synthetic orders in a separate `sim` schema, flagged `is_simulated = TRUE`.
-- **Model output** – Forecasts and anomaly flags, always labeled as statistical output.
+### Data Classification
 
-The application uses PostgreSQL for storage and runs locally on Windows.
+| Data Category  | Source                             | Purpose                                |
+| -------------- | ---------------------------------- | -------------------------------------- |
+| Real Data      | Olist Kaggle datasets              | Historical retail analytics            |
+| External Data  | Frankfurter API                    | BRL exchange-rate integration          |
+| Simulated Data | Custom Python order simulator      | Transaction monitoring demonstration   |
+| Model Output   | Statistical and forecasting models | Predictions and anomaly identification |
 
-> **How numbers are handled.** Measured results are generated from the database into [`docs/results_summary.md`](docs/results_summary.md) and [`docs/hypothesis_results.md`](docs/hypothesis_results.md). The snapshot in this README is copied from one pipeline run. Nothing is estimated, invented or typed from memory.
+### Core Platform Capabilities
 
-### Project Links
-
-| Resource | Link |
-|---|---|
-| GitHub Repository | [Real-Time-Retail-Ecommerce-Intelligence](https://github.com/abhinayakuchi-source/Real-Time-Retail-Ecommerce-Intelligence) |
-| Architecture Notes | [docs/architecture.md](docs/architecture.md) |
-| Runbook | [docs/runbook.md](docs/runbook.md) |
-| Data Dictionary (generated) | [docs/data_dictionary.md](docs/data_dictionary.md) |
-| Results Summary (generated) | [docs/results_summary.md](docs/results_summary.md) |
-| Hypothesis Test Results (generated) | [docs/hypothesis_results.md](docs/hypothesis_results.md) |
-| Power BI Measures (built report) | [docs/powerbi/built_report_measures.md](docs/powerbi/built_report_measures.md) |
-| Power BI Full Design (specified) | [docs/powerbi/model_and_pages.md](docs/powerbi/model_and_pages.md) |
-| Excel and Power Query Guide | [docs/excel_power_query.md](docs/excel_power_query.md) |
-
-**Hosting:** Local (Windows). Not deployed to a public server (see [Deployment](#-deployment)).  
-**Database:** PostgreSQL
+- Unified PostgreSQL data warehouse.
+- Validated and repeatable ETL pipeline.
+- Reusable business metrics.
+- Customer segmentation using RFM and K-Means.
+- Cohort retention and Customer Lifetime Value analysis.
+- Revenue forecasting using ARIMA candidates.
+- Statistical anomaly detection.
+- Interactive dashboards and reports.
+- Automated testing and data reconciliation.
 
 ---
 
 ## 🎯 Problem Statement
 
-Retail data usually arrives as many separate files with duplicates, per-order identifiers, multi-row payments and inconsistent definitions. Analysts then report different revenue and customer numbers depending on how they join the tables.
+E-commerce platforms generate large volumes of transactional data across customers, orders, products, payments, sellers and deliveries.
 
-This platform addresses that problem by providing:
+However, raw datasets frequently contain duplicate records, inconsistent identifiers, multiple payment entries and complex relationships.
 
-- A validated, repeatable data pipeline from CSV to analytics-ready tables.
-- Metrics defined once, in SQL, and reused everywhere.
-- Join logic that prevents double counting of revenue.
-- Customer analytics based on the real customer identifier.
-- Statistical analysis that reports effect sizes, not just p-values.
-- Forecasts chosen by backtesting, with honest labeling.
-- Interactive reporting through Streamlit, Excel and Power BI.
-- A clear separation of real, external, simulated and model-generated data.
+These challenges can lead to inaccurate business metrics, inconsistent reporting and unreliable analytical conclusions.
+
+This project addresses these problems by developing a centralized analytics platform that:
+
+- Organizes raw data into a structured warehouse.
+- Implements reliable data validation and transformation.
+- Prevents revenue double counting.
+- Establishes consistent business metric definitions.
+- Identifies customer purchasing patterns.
+- Evaluates delivery and sales performance.
+- Applies statistical and predictive techniques.
+- Presents insights through interactive reporting tools.
 
 ---
 
 ## 🎯 Project Objectives
 
-- Build a reproducible pipeline from raw CSV files to a star schema.
-- Validate files, headers, row counts and keys at every boundary.
-- Implement incremental loading that never duplicates data.
-- Define business metrics once and reuse them across all tools.
-- Reconcile revenue and payment totals across tables.
-- Perform exploratory analysis and hypothesis testing with effect sizes.
-- Segment customers with RFM and K-Means, and analyze cohorts and lifetime value.
-- Analyze delivery performance and its relationship with reviews.
+- Develop a complete ETL pipeline using Python and PostgreSQL.
+- Implement a layered data warehouse architecture.
+- Perform data cleaning, transformation and validation.
+- Design a relational star schema.
+- Build reusable SQL business metrics.
+- Analyze sales and customer performance.
+- Implement RFM segmentation and K-Means clustering.
+- Perform cohort retention and CLV analysis.
+- Evaluate delivery performance and customer reviews.
+- Apply hypothesis testing and statistical analysis.
 - Forecast monthly revenue using backtested models.
-- Detect unusual days with a robust statistical method.
-- Integrate a live external API and a labeled order simulator.
-- Deliver results through a Streamlit app, an Excel workbook and a Power BI report.
-- Automate verification with tests and a project completeness checker.
-- Use Git and GitHub for version control.
+- Detect unusual sales and order patterns.
+- Integrate an external exchange-rate API.
+- Develop interactive dashboards using Streamlit and Power BI.
+- Generate Excel-based analytical reports.
+- Automate project verification through testing.
 
 ---
 
 ## ✨ Key Features
 
-| Feature | Description |
-|---|---|
-| Validated CSV Loading | Checks file existence, headers, record counts and loads with PostgreSQL `COPY` inside one transaction. |
-| Incremental ETL | SHA-256 file fingerprints and insert-only loading by natural key, so reruns add nothing. |
-| Layered Warehouse | Raw, staging, core (star schema), analytics, ops and sim schemas. |
-| Data Cleaning | Typed columns, trimmed text, documented de-duplication keys, corrected column typos. |
-| Reconciliation Checks | Item revenue, payment totals and row counts verified between tables; hard failures stop the build. |
-| Business Views | 13 SQL views plus a cohort view shared by every interface. |
-| Hypothesis Testing | Four pre-defined tests with effect sizes and Bonferroni correction. |
-| Customer Segmentation | RFM scoring, rule-based segments and K-Means clustering. |
-| Cohort and CLV Analysis | Retention by first-purchase month; observed and assumption-based lifetime value. |
-| Delivery Analysis | Lateness buckets, delivery time and review score by timeliness and state. |
-| Sales Forecasting | Naive baseline versus ARIMA candidates, selected by backtest. |
-| Anomaly Detection | Rolling robust z-scores on daily orders and revenue. |
-| Live FX API Integration | BRL to USD rates stored as external data. |
-| Order Simulator | Timed micro-batches of labeled synthetic orders. |
-| Streamlit App | Seven interactive pages including a live monitor. |
-| Excel Workbook | Formula-driven KPI summary, monthly analysis and pivot-ready data. |
-| Power BI Report | One-page executive report with eight DAX measures (fuller design documented). |
-| Pipeline Runner | One command runs every step and resumes after a failure. |
-| Project Checker | Detects missing, empty or truncated files. |
-| Automated Testing | More than 130 tests across configuration, ETL, SQL, analytics and the app. |
+| Feature                 | Implementation                                    |
+| ----------------------- | ------------------------------------------------- |
+| Data Ingestion          | Validated CSV loading using PostgreSQL COPY       |
+| Incremental ETL         | SHA-256 file fingerprints and insert-only loading |
+| Data Warehouse          | Raw, Staging, Core and Analytics layers           |
+| Data Cleaning           | Type conversion, trimming and deduplication       |
+| Data Reconciliation     | Revenue, payment and row-count verification       |
+| SQL Analytics           | 14 analytics views                                |
+| Customer Segmentation   | RFM scoring and K-Means                           |
+| Cohort Analysis         | Monthly customer retention                        |
+| Customer Lifetime Value | Observed and assumption-based projected CLV       |
+| Statistical Analysis    | Four hypothesis tests                             |
+| Sales Forecasting       | Naive baseline and ARIMA comparison               |
+| Anomaly Detection       | Rolling robust Z-score                            |
+| External API            | Frankfurter exchange-rate integration             |
+| Live Monitoring         | Simulated transaction stream                      |
+| Streamlit               | Seven interactive application pages               |
+| Excel                   | KPI reporting and pivot-ready data                |
+| Power BI                | Executive report with eight DAX measures          |
+| Automation              | Centralized pipeline runner                       |
+| Quality Assurance       | More than 130 automated tests                     |
 
 ---
 
 ## 🛠️ Technology Stack
 
-### Data and Analytics
+### Languages and Data Processing
 
-| Technology | Purpose |
-|---|---|
-| Python 3.11 | Pipeline scripts and analytics. |
-| pandas | Data manipulation and reporting. |
-| NumPy | Numerical computation. |
-| SciPy | Statistical tests. |
-| scikit-learn | K-Means clustering and silhouette scoring. |
-| statsmodels | ARIMA forecasting models. |
-| SQL | Transformations, views and business logic. |
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,postgresql,git,github,vscode](https://skillicons.dev/icons?i=python,postgresql,git,github,vscode)" />
+\</p>
 
-### Database
+| Technology   | Application                            |
+| ------------ | -------------------------------------- |
+| Python 3.11  | ETL, analytics and automation          |
+| SQL          | Data transformation and business logic |
+| pandas       | Data manipulation                      |
+| NumPy        | Numerical computation                  |
+| SciPy        | Statistical analysis                   |
+| scikit-learn | Customer clustering                    |
+| statsmodels  | Time-series forecasting                |
 
-| Technology | Purpose |
-|---|---|
-| PostgreSQL | Data warehouse. |
-| SQLAlchemy 2 | Database access and connection management. |
-| psycopg2 | PostgreSQL driver, including bulk `COPY` loading. |
+### Database and Data Engineering
 
-### Visualization and Applications
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgresql](https://skillicons.dev/icons?i=postgresql)" />
+\</p>
 
-| Technology | Purpose |
-|---|---|
-| Streamlit | Interactive multi-page analytics application. |
-| Plotly | Interactive charts. |
-| Matplotlib / Seaborn | Static analysis figures. |
-| Power BI Desktop (DAX) | Executive dashboard. |
-| Excel (openpyxl, Power Query) | Workbook export and pivot-ready data. |
+- PostgreSQL – Relational data warehouse.
+- SQLAlchemy 2 – Database connectivity.
+- psycopg2 – PostgreSQL driver and bulk loading.
+- SHA-256 – File fingerprinting and incremental loading.
 
-### Development and Quality Tools
+### Business Intelligence and Visualization
 
-| Tool | Purpose |
-|---|---|
-| Visual Studio Code | Development environment. |
-| pytest | Automated testing. |
-| Streamlit AppTest | Headless testing of every app page. |
-| python-dotenv | Environment variable management. |
-| requests | External API calls. |
-| Git and GitHub | Version control and source hosting. |
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=excel](https://skillicons.dev/icons?i=excel)" />
+&#x20; \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />
+&#x20; \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge\&logo=plotly\&logoColor=white)" />
+\</p>
 
-### External Data
+- Power BI Desktop – Interactive executive reporting.
+- Microsoft Excel – KPI summaries and analytical workbooks.
+- Streamlit – Multi-page analytics application.
+- Plotly – Interactive visualizations.
+- Matplotlib and Seaborn – Statistical figures.
+- Power Query – Data transformation.
 
-| Source | Purpose |
-|---|---|
-| Olist datasets (Kaggle) | Real transactional and marketing funnel data. |
-| Frankfurter API | ECB reference exchange rates. |
+### Development and Testing
+
+- Visual Studio Code.
+- Git and GitHub.
+- pytest.
+- Streamlit AppTest.
+- python-dotenv.
+- requests.
 
 ---
 
 ## 🏗️ System Architecture
 
-The platform follows a layered pipeline architecture: source files flow through validation, raw storage, cleaning, modelling and analytics, then out to three interfaces.
+The platform follows a layered data engineering architecture that transforms raw datasets into analytics-ready information.
+
+### End-to-End Architecture
 
 ```mermaid
-flowchart LR
-    A[Olist CSVs<br/>9 core + 2 marketing] --> B[Validate + load<br/>load_raw / run_incremental]
-    X[Frankfurter FX API<br/>external rates] --> F[core.fx_rates]
-    B --> R[(raw)]
-    R --> S[(staging<br/>typed, de-duplicated)]
-    S --> C[(core<br/>star schema)]
-    C --> V[(analytics<br/>views + result tables)]
-    SIM[Order simulator<br/>SYNTHETIC] --> M[(sim)]
-    V --> ST[Streamlit<br/>7 pages]
-    V --> XL[Excel workbook]
-    XL --> PBI[Power BI report<br/>1 page built on the Excel export]
-    M --> ST
-    O[(ops<br/>runs, watermarks, validation)] -.tracks.- B
-    O -.tracks.- C
+flowchart TD
+    A["Olist CSV Datasets"] --> B["Data Validation"]
+    X["Frankfurter FX API"] --> F["External FX Data"]
+    B --> C["Raw Layer"]
+    C --> D["Staging Layer"]
+    D --> E["Core Star Schema"]
+    E --> G["Analytics Layer"]
+    F --> E
+    H["Python Analytics"] --> G
+    I["Simulated Order Generator"] --> J["Simulation Schema"]
+    G --> K["Streamlit Application"]
+    G --> L["Excel Workbook"]
+    L --> M["Power BI Report"]
+    J --> K
 ```
 
-### Pipeline Processing Workflow
+### Pipeline Workflow
 
-1. CSV files are validated for existence, headers and record counts.
-2. Files are bulk-loaded into the `raw` schema as text.
-3. Staging tables are rebuilt with types, trimming and de-duplication.
-4. The core star schema is rebuilt and reconciliation checks run.
-5. Business views are created in the `analytics` schema.
-6. Python scripts compute RFM, cohorts, CLV, forecasts, anomalies and statistical tests.
-7. Result tables and reports are written for the applications.
-8. Streamlit, Excel and Power BI read the same views and tables.
-
-### Data Separation Workflow
-
-| Data kind | Storage | Where it appears |
-|---|---|---|
-| Real | `raw`, `staging`, `core`, `analytics` | All results and dashboards |
-| External | `core.fx_rates` | Optional USD views only |
-| Simulated | `sim` | Live Transaction Monitor page only, labeled SIMULATED |
-| Model output | `analytics.sales_forecast`, `analytics.daily_anomalies` | Forecast page, always labeled model output |
+1. Validate the source CSV files.
+2. Load records into PostgreSQL raw tables.
+3. Transform and clean data in the staging layer.
+4. Build the core star schema.
+5. Execute data reconciliation checks.
+6. Create reusable analytics views.
+7. Run customer, statistical and forecasting analysis.
+8. Generate analytical reports.
+9. Connect reporting applications to the database.
 
 ### Design Principles
 
-- **One definition per metric.** Defined in SQL, reused in Python, Excel, Power BI and Streamlit.
-- **No double counting.** Items and payments are aggregated to order grain before joining.
-- **Customer identity.** `customer_unique_id` is the customer; `customer_id` is per order.
-- **Atomic rebuilds.** Each rebuild runs in one transaction, so a failure leaves the previous state intact.
-- **Idempotent loads.** Reruns never duplicate data.
-- **Evidence over assertion.** Models are selected by backtest; tests report effect sizes; assumptions are labeled.
+- **Single source of truth:** Business metrics are defined centrally.
+- **Data integrity:** Validation and reconciliation prevent inconsistent results.
+- **No double counting:** Aggregations respect the correct data grain.
+- **Idempotency:** Repeated pipeline executions do not duplicate unchanged records.
+- **Transparency:** Historical, external, simulated and model-generated data remain separate.
+- **Reproducibility:** Analytical results can be regenerated from the pipeline.
 
 ---
 
 ## 🗄️ Database Design
 
-The warehouse uses six PostgreSQL schemas.
+The platform uses six PostgreSQL schemas.
 
-| Schema | Purpose |
-|---|---|
-| `raw` | The 11 source files as text with exact column names (including source typos) and audit columns. |
-| `staging` | 11 typed, de-duplicated tables with primary keys. |
-| `core` | Star schema: 5 dimensions, 5 facts and `fx_rates`. |
-| `analytics` | 14 views plus result tables `customer_rfm`, `sales_forecast`, `daily_anomalies`. |
-| `ops` | `etl_runs`, `etl_watermark`, `validation_results`. |
-| `sim` | `orders_simulated`, `order_items_simulated` (synthetic only). |
+| Schema      | Purpose                               |
+| ----------- | ------------------------------------- |
+| `raw`       | Original source records               |
+| `staging`   | Cleaned and typed datasets            |
+| `core`      | Centralized star schema               |
+| `analytics` | Business views and analytical results |
+| `ops`       | ETL execution and validation tracking |
+| `sim`       | Synthetic transaction data            |
 
 ### Core Star Schema
 
-| Table | Type | Grain |
-|---|---|---|
-| `dim_date` | Dimension | One row per calendar day |
-| `dim_customers` | Dimension | One row per `customer_unique_id` |
-| `dim_products` | Dimension | One row per `product_id` |
-| `dim_sellers` | Dimension | One row per `seller_id` |
-| `dim_geolocation` | Dimension | One row per zip prefix |
-| `fact_orders` | Fact | One row per `order_id` |
-| `fact_order_items` | Fact | One row per `order_id` + `order_item_id` |
-| `fact_payments` | Fact | One row per `order_id` + `payment_sequential` |
-| `fact_reviews` | Fact | One row per `review_id` + `order_id` |
-| `fact_marketing_funnel` | Fact | One row per `mql_id` |
+| Table                 | Type      | Grain                        |
+| --------------------- | --------- | ---------------------------- |
+| dim_date              | Dimension | One row per date             |
+| dim_customers         | Dimension | One row per unique customer  |
+| dim_products          | Dimension | One row per product          |
+| dim_sellers           | Dimension | One row per seller           |
+| dim_geolocation       | Dimension | One row per zip prefix       |
+| fact_orders           | Fact      | One row per order            |
+| fact_order_items      | Fact      | One row per order item       |
+| fact_payments         | Fact      | One row per payment          |
+| fact_reviews          | Fact      | One row per review and order |
+| fact_marketing_funnel | Fact      | One row per marketing lead   |
 
-### Database Relationship
+### Database Relationship Diagram
 
 ```mermaid
 erDiagram
     DIM_DATE ||--o{ FACT_ORDERS : purchase_date
     DIM_CUSTOMERS ||--o{ FACT_ORDERS : places
     FACT_ORDERS ||--o{ FACT_ORDER_ITEMS : contains
-    FACT_ORDERS ||--o{ FACT_PAYMENTS : paid_by
-    FACT_ORDERS ||--o{ FACT_REVIEWS : reviewed_in
-    DIM_PRODUCTS ||--o{ FACT_ORDER_ITEMS : sold_as
-    DIM_SELLERS ||--o{ FACT_ORDER_ITEMS : sold_by
-
-    FACT_ORDERS {
-        string order_id
-        string customer_unique_id
-        string order_status
-        boolean is_kpi_order
-        numeric items_revenue
-        numeric freight_total
-        numeric payment_total
-        int review_score
-        int delivery_delay_days
-        boolean is_delivered_on_time
-    }
-    FACT_ORDER_ITEMS {
-        string order_id
-        int order_item_id
-        string product_id
-        string seller_id
-        numeric price
-        numeric freight_value
-    }
+    FACT_ORDERS ||--o{ FACT_PAYMENTS : receives
+    FACT_ORDERS ||--o{ FACT_REVIEWS : receives
+    DIM_PRODUCTS ||--o{ FACT_ORDER_ITEMS : includes
+    DIM_SELLERS ||--o{ FACT_ORDER_ITEMS : sells
 ```
 
-The complete column listing for every table is generated into [`docs/data_dictionary.md`](docs/data_dictionary.md).
+### Data Quality and Reconciliation
 
-### Data Quality Rules and Source Pitfalls
+The pipeline handles several source-data challenges:
 
-| Pitfall in the source | How it is handled |
-|---|---|
-| `customer_id` is per order | RFM, cohorts and CLV use `customer_unique_id` |
-| Several payment rows per order | Payments are aggregated to order grain before joining |
-| `price` and `freight_value` are item-level | Items are aggregated in their own subquery |
-| `review_id` repeats across orders | Keyed on `(review_id, order_id)`; one score per order: latest answer timestamp, then creation date, then `review_id` |
-| Many geolocation rows per zip prefix | Aggregated to one row per prefix |
-| Column typos (`lenght`) | Kept in `raw`, corrected in `staging` |
-| Canceled and unavailable orders | One flag, `is_kpi_order`, defined once |
-| Delivery lateness | Compared by calendar day |
+- Per-order customer identifiers versus unique customer identifiers.
+- Multiple payment records per order.
+- Multiple product items per order.
+- Duplicate review identifiers.
+- Repeated geolocation zip prefixes.
+- Inconsistent source column names.
+- Canceled and unavailable orders.
+- Missing and orphaned relationships.
 
-### Reconciliation Checks (core build)
+Reconciliation checks verify:
 
-- Row counts of `fact_orders` and `fact_order_items` equal staging.
-- Sum of order-level item revenue equals the sum of item prices.
-- Sum of order-level payment totals equals the sum of payment values.
-- Every purchase date exists in `dim_date`.
-- Warning counts for orphan keys (orders without customers; items, payments, reviews or deals without a parent).
+- Order and order-item row counts.
+- Item revenue totals.
+- Payment totals.
+- Date dimension coverage.
+- Orphan-key warnings.
 
 ---
 
 ## 🧠 Analytical Methods and Algorithms
 
-### 1. KPI Order and Delivery Classification
+### 1. KPI and Delivery Classification
 
-Business metrics depend on two rules defined once in `core`.
+Business metrics use centralized rules to identify eligible orders and classify delivery performance.
 
-| Condition | Result |
-|---|---|
-| `order_status` is `canceled` or `unavailable` | Not a KPI order |
-| Any other status | KPI order |
-| Delivered date is on or before estimated date (by calendar day) | On time |
-| Delivered date is after estimated date | Late |
-| No delivered date | Excluded from delivery metrics |
-
-```text
-is_kpi_order = order_status NOT IN ('canceled', 'unavailable')
-
-IF delivered_date IS NULL OR estimated_date IS NULL:
-    on_time = NULL
-ELSE:
-    delay_days = date(delivered) - date(estimated)
-    on_time = (delay_days <= 0)
-```
-
-**Illustrative example (fictional dates):** estimated 2030-01-10.
-
-| Delivered | Delay days | Classification |
-|---|---|---|
-| 2030-01-08 | -2 | On time |
-| 2030-01-10 | 0 | On time |
-| 2030-01-13 | 3 | Late (1 to 3 days) |
-| not delivered | n/a | Excluded |
+- Canceled and unavailable orders are excluded from KPI orders.
+- Orders delivered on or before the estimated date are classified as on time.
+- Orders delivered after the estimated date are classified as late.
+- Undelivered orders are excluded from delivery calculations.
 
 ### 2. RFM Customer Segmentation
 
-Recency and monetary value get 1 to 5 rank-based scores; frequency gets 1 to 3. Segments are assigned by the first matching rule.
+RFM analysis evaluates customers using:
 
-| Rule (evaluated in order) | Segment |
-|---|---|
-| F >= 2 and R >= 4 | repeat_active |
-| F >= 2 | repeat_lapsing |
-| R >= 4 and M >= 4 | new_high_value |
-| R >= 4 | new_customer |
-| R <= 2 | one_time_lapsed |
-| Otherwise | one_time_mid |
+| Metric    | Meaning                           |
+| --------- | --------------------------------- |
+| Recency   | How recently a customer purchased |
+| Frequency | Number of customer orders         |
+| Monetary  | Total customer spending           |
 
-```text
-snapshot = latest purchase date + 1 day
-recency  = snapshot - last_purchase        (lower is better)
-F score  = 1 if one order, 2 if two, 3 if three or more
-R, M     = rank-based quintiles (ties broken by row order)
-```
-
-Frequency is not scored by quintiles because most customers have a single order. K-Means then clusters log-scaled, standardized R, F, M, with `k` from 2 to 6 chosen by silhouette score on a fixed-seed sample.
+The implementation uses rank-based scores, rule-based customer segments and K-Means clustering.
 
 ### 3. Hypothesis Testing
 
-| # | Question | Test |
-|---|---|---|
-| H1 | Do review scores differ between on-time and late orders? | Mann-Whitney U (primary), Welch t-test (check) |
-| H2 | Is review score related to delivery delay? | Spearman correlation |
-| H3 | Does the share of low reviews (1 to 2) depend on timeliness? | Chi-square |
-| H4 | Do review scores differ across payment types? | Kruskal-Wallis (groups under 30 excluded) |
+Four statistical questions are evaluated:
 
-Every result reports an effect size (Cohen's d, rank-biserial r, Spearman rho, Cramér's V, epsilon squared). Significance uses a Bonferroni-corrected threshold of 0.05 / 4 = 0.0125. Results are associations, not causal claims.
+| Hypothesis                               | Statistical Method   |
+| ---------------------------------------- | -------------------- |
+| Delivery timeliness and review scores    | Mann-Whitney U       |
+| Delivery delay and review scores         | Spearman correlation |
+| Low review share and delivery timeliness | Chi-square           |
+| Review scores across payment types       | Kruskal-Wallis       |
 
-### 4. Sales Forecast Model Selection
+Effect sizes and Bonferroni correction are included to support more reliable interpretation.
 
-```text
-Build monthly revenue series from the longest unbroken run of months
-    each having at least `min_orders` orders
-Exclude a trailing partial month
-Hold out the last N months (default 6)
-FOR each candidate in [naive_last_value, ARIMA(0,1,1), ARIMA(1,1,1), ARIMA(1,0,0)]:
-    fit on training months, forecast the holdout, score MAE, RMSE, MAPE
-Select the candidate with the lowest MAE
-IF the naive baseline wins:
-    report the forecast as low-information
-Refit the winner on all months and forecast the next horizon
-```
+### 4. Revenue Forecasting
 
-Yearly seasonality is not modelled because the data spans about two years.
+Candidate models:
 
-### 5. Anomaly Detection (Robust Z-Score)
+- Naive last-value baseline.
+- ARIMA (0,1,1).
+- ARIMA (1,1,1).
+- ARIMA (1,0,0).
 
-| Condition | Result |
-|---|---|
-| Prior 28 days have zero spread (MAD = 0) | No score, no flag |
-| robust z > 3.5 | Flagged high |
-| robust z < -3.5 | Flagged low |
-| Otherwise | Normal |
+Models are compared through historical backtesting using MAE, RMSE and MAPE. The candidate with the lowest MAE is selected.
 
-```text
-median = median of the previous 28 days   (current day excluded)
-MAD    = median(|x - median|) over the same window
-z      = 0.6745 * (x - median) / MAD
-flag   = |z| > 3.5
-```
+### 5. Anomaly Detection
 
-A flag is a statistical signal, not an explanation. Each flagged date should be investigated before a cause is assigned.
+A rolling robust Z-score identifies unusual daily order and revenue patterns.
+
+- Historical window: Previous 28 days.
+- High anomaly threshold: Robust Z-score above 3.5.
+- Low anomaly threshold: Robust Z-score below -3.5.
+- Flat historical windows are not flagged.
 
 ### 6. Customer Lifetime Value
 
-```text
-Observed revenue per customer = sum of the customer's item revenue      (data)
-Projected CLV = average order value x orders per customer per year x ASSUMED lifetime (years)
-```
+The project calculates observed customer revenue and assumption-based projected CLV.
 
-The lifetime is an assumption set by the analyst, not a finding from the data.
-
-### Algorithm Complexity
-
-- Classification of a single order: O(1); of n orders: O(n).
-- RFM ranking: O(n log n).
-- Robust z-scores over d days with window w: O(d · w log w).
-- Backtesting k candidates: O(k) model fits.
+Projected CLV is explicitly identified as an assumption-driven estimate rather than a measured customer lifetime.
 
 ---
 
 ## 🔌 Command and Application Reference
 
-This project is operated through command-line scripts and a Streamlit app rather than a REST API.
+### Main Pipeline
 
-### Pipeline Steps (`python scripts/run_pipeline.py`)
-
-| Step | Script | Description |
-|---|---|---|
-| ddl | `run_ddl.py` | Create schemas and tables (idempotent). |
-| raw | `run_incremental.py` or `load_raw.py` | Validate and load CSVs into `raw`. |
-| staging | `run_transform.py` | Rebuild typed, de-duplicated tables. |
-| core | `run_core.py` | Rebuild the star schema and views, run reconciliation checks. |
-| analytics | `run_analytics.py` | Create the business views. |
-| customers | `run_customer_analytics.py` | RFM, K-Means, cohorts, CLV. |
-| forecast | `run_forecast_anomaly.py` | Delivery analysis, forecast, anomaly flags. |
-| hypothesis | `run_hypothesis_tests.py` | Four statistical tests. |
-| eda | `run_eda.py` | Data profile and figures. |
-| dictionary | `generate_data_dictionary.py` | Write the data dictionary. |
-| results | `generate_results_summary.py` | Write the results summary. |
+```powershell
+python scripts/run_pipeline.py
+```
 
 ### Useful Commands
 
-| Task | Command |
-|---|---|
-| Show the plan without running | `python scripts/run_pipeline.py --list` |
-| Resume after a failure | `python scripts/run_pipeline.py --from core` |
-| Full refresh of raw data | `python scripts/run_pipeline.py --full` |
-| Include FX rates and Excel export | `python scripts/run_pipeline.py --with-fx --with-excel` |
-| Check all project files | `python scripts/check_project_files.py` |
-| Fetch exchange rates | `python scripts/run_fx.py --cover-olist` |
-| Generate simulated orders | `python scripts/run_simulator.py --batches 200 --interval 3` |
-| Clear simulated orders | `python scripts/run_simulator.py --reset` |
-| Export the Excel workbook | `python scripts/export_excel.py` |
-| Compare Power BI cards with SQL | `python scripts/powerbi_reference_values.py` |
-| Run the app | `python -m streamlit run streamlit_app/Executive_Summary.py` |
+| Operation            | Command                                                      |
+| -------------------- | ------------------------------------------------------------ |
+| List pipeline steps  | `python scripts/run_pipeline.py --list`                      |
+| Resume pipeline      | `python scripts/run_pipeline.py --from core`                 |
+| Full raw refresh     | `python scripts/run_pipeline.py --full`                      |
+| Include FX and Excel | `python scripts/run_pipeline.py --with-fx --with-excel`      |
+| Run project checker  | `python scripts/check_project_files.py`                      |
+| Run automated tests  | `python -m pytest -v`                                        |
+| Fetch exchange rates | `python scripts/run_fx.py --cover-olist`                     |
+| Run simulator        | `python scripts/run_simulator.py --batches 200 --interval 3` |
+| Export Excel         | `python scripts/export_excel.py`                             |
+| Run Streamlit        | `python -m streamlit run streamlit_app/Executive_Summary.py` |
 
-### Streamlit Pages
+### Streamlit Application Pages
 
-| # | Page | Content |
-|---|---|---|
-| 1 | Executive Summary | KPI cards, monthly revenue and orders, status mix, definitions, pipeline status |
-| 2 | Sales Analytics | Month-range filter, revenue and average order value trends, categories, states, payment mix |
-| 3 | Customer Segmentation (RFM) | Segment sizes and revenue shares, K-Means profile, recency versus revenue |
-| 4 | Cohort Retention and CLV | Retention heatmap, observed CLV, assumption-labeled projected CLV |
-| 5 | Delivery Performance | Lateness buckets, review score by lateness, state delivery times |
-| 6 | Forecast and Anomalies | Actual versus model forecast, flagged days |
-| 7 | Live Transaction Monitor | SIMULATED order stream with auto-refresh |
-
-### Script Exit Codes
-
-| Code | Meaning |
-|---|---|
-| 0 | Step completed successfully. |
-| 1 | Configuration, database, validation or data error. A message explains the cause. |
-
-### Generated Outputs
-
-| File | Created by |
-|---|---|
-| `docs/data_dictionary.md` | `generate_data_dictionary.py` |
-| `docs/results_summary.md` | `generate_results_summary.py` |
-| `docs/hypothesis_results.md` | `run_hypothesis_tests.py` |
-| `docs/cohort_retention.csv` | `run_customer_analytics.py` |
-| `docs/figures/*.png` | EDA, customer and forecast scripts |
-| `excel/retail_intelligence.xlsx` | `export_excel.py` (git-ignored) |
+| Page                     | Description                                   |
+| ------------------------ | --------------------------------------------- |
+| Executive Summary        | Business KPIs and monthly performance         |
+| Sales Analytics          | Revenue, AOV, categories and payment analysis |
+| Customer Segmentation    | RFM segments and K-Means                      |
+| Cohort Retention and CLV | Customer retention and lifetime value         |
+| Delivery Performance     | Delivery delays and customer reviews          |
+| Forecast and Anomalies   | Revenue predictions and unusual patterns      |
+| Live Transaction Monitor | Simulated incoming orders                     |
 
 ---
 
 ## 📁 Project Structure
 
 ```text
-Data-Analytics-Project/
+Real-Time-Retail-Ecommerce-Intelligence/
 │
 ├── README.md
 ├── requirements.txt
@@ -528,39 +501,51 @@ Data-Analytics-Project/
 │   └── settings.py
 │
 ├── sql/
-│   ├── ddl/                 001_schemas, 002_raw_tables, 003_ops_tables, 004_fx_sim_tables
-│   ├── transforms/          010_staging, 020_core
-│   └── analytics/           030_views, 040_cohorts
+│   ├── ddl/
+│   ├── transforms/
+│   └── analytics/
 │
 ├── src/
-│   ├── common/              db.py, logger.py, validators.py, reporting.py
-│   ├── etl/                 extract.py, load.py, incremental.py
-│   ├── analytics/           rfm.py, clv.py, delivery.py, forecasting.py, anomaly.py,
-│   │                        stats_tests.py, excel_report.py
-│   └── live/                fx_api.py, order_simulator.py
+│   ├── common/
+│   ├── etl/
+│   ├── analytics/
+│   └── live/
 │
-├── scripts/                 pipeline steps, generators, checkers, simulator
+├── scripts/
+│   ├── run_pipeline.py
+│   ├── run_analytics.py
+│   ├── run_forecast_anomaly.py
+│   ├── run_customer_analytics.py
+│   ├── run_hypothesis_tests.py
+│   └── ...
 │
 ├── streamlit_app/
 │   ├── Executive_Summary.py
 │   ├── app_common.py
-│   └── pages/               2_Sales_Analytics ... 7_Live_Transaction_Monitor
+│   └── pages/
 │
-├── tests/                   pytest suite
+├── tests/
 │
 ├── docs/
-│   ├── architecture.md, runbook.md, excel_power_query.md
-│   ├── powerbi/             built_report_measures.md, model_and_pages.md, dax_measures.md
-│   ├── figures/             generated charts
-│   ├── screenshots/         Power BI screenshots
-│   └── (generated reports)  data_dictionary, results_summary, hypothesis_results
+│   ├── architecture.md
+│   ├── runbook.md
+│   ├── data_dictionary.md
+│   ├── results_summary.md
+│   ├── hypothesis_results.md
+│   ├── figures/
+│   ├── screenshots/
+│   └── powerbi/
 │
-├── powerbi/                 retail_intelligence.pbix
-├── excel/                   generated workbook (git-ignored)
-└── data/raw/                source CSV files (git-ignored)
+├── powerbi/
+│   └── retail_intelligence.pbix
+│
+├── excel/
+│
+└── data/
+    └── raw/
 ```
 
-*The structure above reflects the actual repository. Raw data, logs, the virtual environment and the generated workbook are not committed.*
+*Raw datasets, environment files, logs and generated workbooks are excluded from version control where configured in `.gitignore`.*
 
 ---
 
@@ -568,48 +553,49 @@ Data-Analytics-Project/
 
 ### Prerequisites
 
-- Windows with PowerShell.
+- Windows and PowerShell.
 - Python 3.11.
-- PostgreSQL (tested with version 18).
+- PostgreSQL.
 - Git.
 - Visual Studio Code.
-- Power BI Desktop and Excel (optional, for the report and workbook).
-- A free Kaggle account to download the datasets.
+- Kaggle account.
+- Power BI Desktop and Excel (optional).
 
-### Step 1: Clone the Repository
+### Step 1: Clone Repository
 
 ```powershell
 git clone https://github.com/abhinayakuchi-source/Real-Time-Retail-Ecommerce-Intelligence.git
+
 cd Real-Time-Retail-Ecommerce-Intelligence
 ```
 
-### Step 2: Create the Virtual Environment and Install Dependencies
+### Step 2: Create Virtual Environment
 
 ```powershell
 python -m venv .venv
+
 .\.venv\Scripts\Activate.ps1
+
 python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
+
+pip install -r requirements.txt
 ```
 
-If PowerShell blocks activation, run `Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned` once.
+### Step 3: Create PostgreSQL Database
 
-### Step 3: Create the Database
+```sql
+CREATE USER retail_app WITH PASSWORD 'YOUR_STRONG_PASSWORD';
 
-Run as the `postgres` user (use the full path to `psql.exe` if it is not on PATH):
-
-```powershell
-psql -U postgres -c "CREATE USER retail_app WITH PASSWORD 'choose_a_strong_password';"
-psql -U postgres -c "CREATE DATABASE retail_intelligence OWNER retail_app;"
+CREATE DATABASE retail_intelligence OWNER retail_app;
 ```
 
-### Step 4: Configure Environment Variables
+### Step 4: Configure Environment
 
 ```powershell
 Copy-Item .env.example .env
 ```
 
-Edit `.env`:
+Configure `.env`:
 
 ```env
 DB_HOST=localhost
@@ -623,266 +609,282 @@ DATA_RAW_DIR=data/raw
 FX_API_BASE_URL=https://api.frankfurter.dev/v1
 ```
 
-| Variable | Meaning |
-|---|---|
-| `DB_HOST`, `DB_PORT` | PostgreSQL host and port. |
-| `DB_NAME`, `DB_USER`, `DB_PASSWORD` | Database credentials (the placeholder `change_me` is rejected). |
-| `LOG_LEVEL` | DEBUG, INFO, WARNING, ERROR or CRITICAL. |
-| `DB_CONNECT_TIMEOUT` | Seconds before a connection attempt fails. |
-| `DATA_RAW_DIR` | Folder containing the CSV files. |
-| `FX_API_BASE_URL` | Frankfurter API base URL. |
+### Step 5: Download Datasets
 
-Never commit `.env`; it is git-ignored.
+Download the following datasets from Kaggle:
 
-### Step 5: Download the Data
+- Brazilian E-Commerce Public Dataset by Olist.
+- Marketing Funnel by Olist.
 
-From Kaggle, download **Brazilian E-Commerce Public Dataset by Olist** (9 CSV files) and **Marketing Funnel by Olist** (2 CSV files). Place all 11 CSV files directly in `data\raw\` with no subfolders. Check each dataset's license on its Kaggle page.
+Place all 11 CSV files inside:
 
-### Step 6: Verify the Setup
+```text
+data/raw/
+```
+
+### Step 6: Verify the Project
 
 ```powershell
 python scripts/check_project_files.py
+
 python -m pytest -v
 ```
 
-### Step 7: Run the Pipeline
+### Step 7: Execute Pipeline
 
 ```powershell
 python scripts/run_pipeline.py
 ```
 
-### Step 8: Open the Application
+### Step 8: Launch Application
 
 ```powershell
 python -m streamlit run streamlit_app/Executive_Summary.py
 ```
 
-| Service | Local URL |
-|---|---|
-| Streamlit app | http://localhost:8501 |
+Open:
 
-For the live page, open a second terminal (with the environment active) and run `python scripts/run_simulator.py --batches 200 --interval 3`.
+```text
+http://localhost:8501
+```
 
----
-
-## 📈 Results Snapshot
-
-> Copied from one pipeline run (December 2026). **Regenerate with `python scripts/generate_results_summary.py`** and treat that file as the source of truth. Revenue is in the dataset's currency (BRL) and equals the sum of item price on KPI orders.
-
-### Data Volume
-
-| Table | Rows |
-|---|---|
-| Orders (`olist_orders`) | 99,441 |
-| Order items | 112,650 |
-| Payments | 103,886 |
-| Reviews | 99,224 |
-| Customers (per-order records) | 99,441 |
-| Products | 32,951 |
-| Sellers | 3,095 |
-| Geolocation (raw) | 1,000,163 |
-| Marketing qualified leads | 8,000 |
-| Closed deals | 842 |
-
-Every raw table loaded with CSV record count equal to loaded row count. All core reconciliation checks passed, and all orphan-key warnings were 0.
-
-### Headline KPIs
-
-| KPI | Value |
-|---|---|
-| Orders (any status) | 99,441 |
-| KPI orders | 98,207 |
-| Unique customers (KPI orders) | 94,990 |
-| Items revenue | 13,494,400.74 |
-| Freight (separate) | 2,241,126.29 |
-| Average order value | 137.42 |
-| Average review score | 4.12 |
-| On-time delivery | 93.23% |
-| Order date range | 2016-09-04 to 2018-10-17 |
-
-### Customers
-
-| Item | Value |
-|---|---|
-| Customers scored for RFM | 94,983 (7 excluded for zero item revenue) |
-| Customers with 2 or more orders | 3.04% |
-| Observed revenue per customer | mean 142.07, median 89.89 |
-| K-Means result | best k = 2 (silhouette 0.7068); one cluster of 92,095 customers averaging 1.00 orders and one of 2,888 averaging 2.11 orders |
-| Projected CLV (assumes a 2-year lifetime) | 142.36 (assumption-driven, not a finding) |
-
-### Interpretation
-
-- **Repeat purchasing is rare.** About 3% of scored customers placed more than one order, which limits what cohort retention and lifetime value can show. Very small early cohorts make percentages swing.
-- **K-Means mostly restates order count.** The two clusters are almost entirely one-time versus repeat buyers, so it should not be presented as a rich segmentation.
-- **Projected CLV tracks observed revenue per customer** because customers order roughly once and the assumed horizon is short. It reflects the assumption chosen, not an independent estimate.
-- Statistical test results, the selected forecast model with its backtest metrics and the flagged anomaly days are in [`docs/hypothesis_results.md`](docs/hypothesis_results.md) and [`docs/results_summary.md`](docs/results_summary.md); they are generated, not copied here by hand.
+For simulated transactions, run the simulator in another terminal.
 
 ---
 
-## 🖼️ Screenshots and Figures
+## 📈 Results and Business Insights
 
-### Power BI: Executive Overview
+The following figures represent one pipeline execution in December 2026. They are historical Olist dataset results, not live marketplace statistics.
 
-A one-page report built on the Excel export with eight DAX measures (KPI orders, items revenue, orders with items, average order value, delivered orders, on-time delivery %, average review score, average delivery days). Card values were compared with SQL reference values using `scripts/powerbi_reference_values.py`.
+### Dataset Overview
 
-![Power BI executive overview](docs/screenshots/powerbi_executive_overview.png)
+| Dataset                   |   Records |
+| ------------------------- | --------: |
+| Orders                    |    99,441 |
+| Order Items               |   112,650 |
+| Payments                  |   103,886 |
+| Reviews                   |    99,224 |
+| Customers                 |    99,441 |
+| Products                  |    32,951 |
+| Sellers                   |     3,095 |
+| Geolocation               | 1,000,163 |
+| Marketing Qualified Leads |     8,000 |
+| Closed Deals              |       842 |
 
-The measures are listed in [`docs/powerbi/built_report_measures.md`](docs/powerbi/built_report_measures.md). A fuller design with a star-schema model, six pages and 41 measures is documented in [`docs/powerbi/model_and_pages.md`](docs/powerbi/model_and_pages.md) and [`docs/powerbi/dax_measures.md`](docs/powerbi/dax_measures.md); it is specified but not built.
+### Key Business KPIs
 
-### Generated Analysis Figures
+| KPI                  |            Result |
+| -------------------- | ----------------: |
+| Total Orders         |            99,441 |
+| KPI Orders           |            98,207 |
+| Unique Customers     |            94,990 |
+| Items Revenue        | 13,494,400.74 BRL |
+| Freight Revenue      |  2,241,126.29 BRL |
+| Average Order Value  |        137.42 BRL |
+| Average Review Score |              4.12 |
+| On-Time Delivery     |            93.23% |
 
-![Revenue forecast](docs/figures/forecast_revenue.png)
+### Customer Analytics
 
-![Daily order anomalies](docs/figures/anomalies_daily_orders.png)
+| Metric                           |     Result |
+| -------------------------------- | ---------: |
+| Customers Scored for RFM         |     94,983 |
+| Repeat Customers                 |      3.04% |
+| Mean Observed Customer Revenue   | 142.07 BRL |
+| Median Observed Customer Revenue |  89.89 BRL |
+| Best K-Means Clusters            |          2 |
+| Best Silhouette Score            |     0.7068 |
+| Projected CLV                    | 142.36 BRL |
 
-![Cohort retention](docs/figures/cohort_retention.png)
+### Business Insights
 
-*Figures are produced by the pipeline from the loaded data. The forecast is model output, not observed data.*
+1. **Customer Retention:** Repeat purchases represent a relatively small proportion of customers, highlighting the importance of retention strategies.
+
+2. **Customer Segmentation:** K-Means identifies two major customer groups, primarily distinguishing one-time and repeat purchasers.
+
+3. **Delivery Performance:** The historical dataset shows a 93.23% on-time delivery rate.
+
+4. **Customer Satisfaction:** The average review score is 4.12, providing a useful indicator of customer experience.
+
+5. **Customer Lifetime Value:** Projected CLV depends on an assumed two-year customer lifetime and should not be interpreted as an observed result.
+
+6. **Forecasting:** Revenue forecasts are evaluated against historical holdout data before model selection.
+
+> For the latest generated results, refer to [docs/results_summary.md](docs/results_summary.md) and [docs/hypothesis_results.md](docs/hypothesis_results.md).
 
 ---
 
-## ☁️ Deployment
+## 📊 Screenshots and Visualizations
 
-The platform currently runs **locally** on Windows against a local PostgreSQL database. It is **not deployed** to a public server, because the Streamlit app reads from a live database.
+### Power BI – Executive Dashboard
 
-### Possible Deployment Path (not implemented)
+The implemented Power BI report contains eight DAX measures and is based on the Excel export.
 
-| Component | Option |
-|---|---|
-| Database | A hosted PostgreSQL service |
-| App | Streamlit Community Cloud or a container host |
-| Secrets | Platform secret manager instead of `.env` |
-| Pipeline | A scheduler or CI job running `run_pipeline.py` |
+**Implemented measures include:**
 
-### Local Verification Checklist
+- KPI Orders.
+- Items Revenue.
+- Orders with Items.
+- Average Order Value.
+- Delivered Orders.
+- On-Time Delivery Percentage.
+- Average Review Score.
+- Average Delivery Days.
 
-1. `python scripts/check_project_files.py` reports all files present.
-2. `python -m pytest -v` passes.
-3. `python scripts/run_pipeline.py` completes with `[OK] Pipeline complete`.
-4. The Streamlit app opens and all seven pages load.
-5. `python scripts/powerbi_reference_values.py` values match the Power BI cards.
-6. Reconciliation checks in the core build all pass.
+
+
+### Revenue Forecast
+
+
+
+### Daily Order Anomalies
+
+
+
+### Customer Cohort Retention
+
+
+
+*All figures are generated from the analytical pipeline. Forecasts and anomaly flags represent statistical model outputs.*
+
+**Power BI scope clarification:** The built report contains one executive page and eight measures. The six-page report and 41-measure design is documented separately but has not yet been implemented.
 
 ---
 
 ## 🧪 Testing and Validation
 
-The project uses pytest for automated tests, Streamlit's `AppTest` for headless page testing, and in-pipeline reconciliation checks. The suite passed at the time of the last run.
+The project includes more than 130 automated tests covering:
 
-### Functional and Data Validation Tests
-
-| Test Case | Expected Result |
-|---|---|
-| Missing or empty CSV file | Load rejected with a clear message. |
-| Header mismatch or duplicate columns | Load rejected; no data written. |
-| Row count after load differs from the CSV | Transaction rolled back; previous data kept. |
-| Rerun with unchanged files | Files skipped or zero new rows added. |
-| Duplicate source rows | Removed in staging by documented keys. |
-| Item revenue versus order-level revenue | Totals are equal. |
-| Payment totals versus order-level payments | Totals are equal. |
-| Date key missing from `dim_date` | Core build fails. |
-| Simulated order IDs versus real order IDs | Zero overlap. |
-| Simulated rows | Always flagged `is_simulated = TRUE`. |
-| Same simulator seed | Identical values. |
-| Unreachable database | Sanitized error; password never shown. |
-| Query error in a script | Converted to the project's database error. |
-| Missing table in a Streamlit page | Friendly message, no traceback. |
-| Statistical functions | Correct results on data with known answers. |
-| Forecast series with a missing month | Longest unbroken run is used. |
-| Anomaly detection on flat history | No false flags. |
-| Excel workbook | Summary values are formulas; unsupported functions absent. |
-| DAX documentation | 41 unique measures; references resolve. |
-| Project completeness | Missing, empty or truncated files are detected. |
-
-### Test Coverage Areas
-
-- Configuration, secret handling and logging.
-- CSV validation and file-to-table mapping.
-- DDL and SQL structure.
-- Incremental-load rules.
+- Configuration and environment handling.
+- CSV validation.
+- Data loading and transformation.
+- SQL structure and warehouse operations.
+- Incremental loading.
 - Statistical functions.
-- RFM, CLV, forecasting, backtesting and anomaly logic.
-- FX response parsing and the order simulator.
-- The Excel builder and DAX documentation.
-- All seven Streamlit pages, including empty-data and failure paths.
-- The project completeness checker.
+- Customer segmentation.
+- Forecasting and anomaly detection.
+- Exchange-rate API processing.
+- Excel report generation.
+- Streamlit page testing.
+- Project completeness verification.
 
-Run the suite with:
+### Important Validation Checks
+
+| Test                         | Expected Outcome             |
+| ---------------------------- | ---------------------------- |
+| Missing CSV file             | Loading rejected             |
+| Invalid CSV headers          | Validation failure           |
+| Duplicate source records     | Documented deduplication     |
+| Revenue mismatch             | Reconciliation failure       |
+| Payment mismatch             | Reconciliation failure       |
+| Duplicate pipeline execution | No duplicate inserts         |
+| Simulated order identifiers  | No overlap with real orders  |
+| Database connection failure  | Sanitized error              |
+| Missing application tables   | Friendly application message |
+| Flat anomaly history         | No false anomaly flags       |
+
+Run all tests:
 
 ```powershell
 python -m pytest -v
 ```
 
-Tests that need the database skip with a message if it is unreachable. Synthetic fixtures exist only to test code and are never presented as results.
+The suite passed at the time of the last recorded run.
 
 ---
 
 ## 🔐 Security Considerations
 
-- Credentials are read only from environment variables; `.env` is git-ignored and `.env.example` holds placeholders.
-- The placeholder password `change_me` is rejected at startup.
-- Passwords never appear in logs, reprs or error messages.
-- Database errors are sanitized before display.
-- All queries with user-supplied values are parameterized; table names in dynamic SQL come only from fixed internal lists.
-- A dedicated database user owns the project database.
+- Database credentials are managed through environment variables.
+- `.env` is excluded from Git.
+- Passwords are not exposed in application logs.
+- SQL queries use parameterized values.
+- Database errors are sanitized.
+- A dedicated PostgreSQL application user is used.
 - Raw data and generated workbooks are excluded from version control.
-- Simulated data is isolated in its own schema and constrained so it can never be unflagged.
+- Simulated data is isolated in a dedicated schema.
 
-This is a local analytics project, not a production system. A hosted deployment would need a managed secret store, network restrictions, least-privilege database roles and authentication in front of the app.
+This is an educational portfolio project, not a production-ready commercial application.
+
+---
+
+## ☁️ Deployment
+
+The current application runs locally on Windows using PostgreSQL.
+
+It is not deployed to a public server.
+
+### Potential Deployment Architecture
+
+| Component      | Possible Service          |
+| -------------- | ------------------------- |
+| Database       | Managed PostgreSQL        |
+| Application    | Streamlit Community Cloud |
+| Secrets        | Platform secret manager   |
+| Pipeline       | Scheduled automation      |
+| Source Control | GitHub                    |
+
+A public deployment would require database hosting, secure credentials, network configuration and application access controls.
 
 ---
 
 ## 🔮 Future Enhancements
 
-- Build the fuller six-page Power BI model with the documented relationships and 41 measures.
-- Analyze the loaded marketing funnel data in a dedicated page and report.
-- Show revenue in USD using the stored exchange rates.
-- Add market basket analysis and a seller quality scorecard.
-- Make loading update-aware so changed values for existing keys are applied.
-- Schedule the pipeline and run tests in continuous integration.
-- Containerize the project and consider dbt for the transformation layer.
-- Add a data-quality framework for declarative validation.
-- Deploy a read-only demo with a hosted database.
-- Model yearly seasonality when more history is available.
+- Implement the complete six-page Power BI dashboard.
+- Add dedicated marketing funnel analytics.
+- Expand customer retention analysis.
+- Introduce market basket analysis.
+- Develop seller performance analytics.
+- Add additional forecasting models.
+- Implement update-aware incremental loading.
+- Schedule automated pipeline execution.
+- Integrate continuous integration using GitHub Actions.
+- Containerize the application using Docker.
+- Explore dbt for warehouse transformations.
+- Deploy a read-only interactive demonstration.
 
 ---
 
 ## ⚠️ Limitations and Disclaimer
 
-This is an educational portfolio project built to demonstrate data analytics and engineering skills.
-
-- The data spans about two years, so yearly seasonality is not modelled; the first and last months may be partial.
-- Repeat purchasing is rare in the data, which limits retention and lifetime-value conclusions.
-- Hypothesis tests show associations, not causes.
-- Projected CLV depends on an assumed customer lifetime and is labeled as such.
-- Incremental loading is insert-only; updated values for existing keys are not applied.
-- Staging and core are rebuilt in full on each run, which suits this data size.
-- Rank-based score ties are broken by row order.
-- Simulated orders are synthetic and demonstrate the monitoring pattern only.
-- The FX client targets the Frankfurter v1 endpoint, documented as deprecated but still working; the URL is configurable.
-- The built Power BI report is one page with eight measures; card values are checked against SQL reference values, not by an automated engine.
-- Forecasts and anomaly flags are statistical outputs, not business advice.
-- The Olist data is a public dataset; check its license before reuse.
+- The dataset covers approximately two years of historical activity.
+- Repeat purchasing is relatively rare.
+- Statistical associations do not establish causation.
+- Projected CLV depends on analyst assumptions.
+- Incremental loading is insert-only.
+- Staging and core layers are rebuilt during execution.
+- K-Means clustering largely separates one-time and repeat buyers.
+- Simulated orders are synthetic.
+- Forecasts are statistical outputs, not guaranteed future results.
+- The Power BI implementation is smaller than the documented extended design.
+- The Olist dataset is publicly available; users should review its license before reuse.
 
 ---
 
-## 👩‍💻 Author
+## 👩‍💻 About the Developer
 
-**Abhinaya Kuchi**  
-B.Tech – Artificial Intelligence and Data Science  
-Prathyusha Engineering College
+\<p align="center">   \<img src="[https://img.shields.io/badge/DEVELOPED%20BY-ABHINAYA%20KUCHI-1565C0?style=for-the-badge](https://img.shields.io/badge/DEVELOPED%20BY-ABHINAYA%20KUCHI-1565C0?style=for-the-badge)" /> \</p>
 
-**Project:** Real-Time Retail & E-Commerce Intelligence Platform
+\<p align="center">   \<b>Abhinaya Kuchi\</b>\<br/>   B.Tech – Artificial Intelligence and Data Science\<br/>   Prathyusha Engineering College\<br/>   Aspiring Data Analyst | Data Science Enthusiast \</p>
 
-- **GitHub:** [Abhinaya Kuchi](https://github.com/abhinayakuchi-source)
-- **LinkedIn:** [Abhinaya Kuchi](https://www.linkedin.com/)
+\<p align="center">   \<a href="[https://github.com/abhinayakuchi-source](https://github.com/abhinayakuchi-source)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/](https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-7B1FA2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-7B1FA2?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a> \</p>
 
 ---
 
-## ⭐ Support
+## ⭐ Support the Project
 
-If you find this project interesting or useful, consider giving this repository a ⭐ on GitHub.
+If you find this project interesting, consider giving the repository a star!
 
-Your support and feedback are appreciated!
+\<p align="center">
+&#x20; \<a href="[https://github.com/abhinayakuchi-source/Real-Time-Retail-Ecommerce-Intelligence](https://github.com/abhinayakuchi-source/Real-Time-Retail-Ecommerce-Intelligence)">
+&#x20;   \<img src="[https://img.shields.io/badge/⭐%20STAR%20THIS%20REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/⭐%20STAR%20THIS%20REPOSITORY-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
-**Developed with dedication by Abhinaya Kuchi.**
+\<p align="center">
+&#x20; \<b>Built with Python, SQL, PostgreSQL and a passion for Data Analytics.\</b>
+\</p>
+
+\<p align="center">
+&#x20; © 2026 Abhinaya Kuchi. All Rights Reserved.
+\</p>
