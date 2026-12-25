@@ -79,8 +79,8 @@ The platform also includes a simulated live-order monitoring system, external ex
   </a>
 </p>
 <p align="center">
-  <a href="[Visit App](https://retail-ecommerce-intelligence.streamlit.app/)">
-    <img src="https://img.shields.io/badge/🚀_Live_Dashboard-Open_Streamlit_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <a href="https://retail-ecommerce-intelligence.streamlit.app/" target="_blank">
+    <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-OPEN_DASHBOARD-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Open Live Dashboard"/>
   </a>
 </p>
 **Execution:** Local Windows environment  
