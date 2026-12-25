@@ -82,13 +82,10 @@ The platform also includes a simulated live-order monitoring system, external ex
   <a href="[Visit App](https://retail-ecommerce-intelligence.streamlit.app/)">
     <img src="https://img.shields.io/badge/🚀_Live_Dashboard-Open_Streamlit_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
   </a>
-  <a href="https://github.com/abhinayakuchi-source/Real-Time-Retail-Ecommerce-Intelligence">
-    <img src="https://img.shields.io/badge/GitHub-View_Source_Code-181717?style=for-the-badge&logo=github" />
-  </a>
 </p>
 **Execution:** Local Windows environment  
 **Database:** PostgreSQL  
-**Deployment:** Local application; public deployment is not implemented.
+**Deployment:** public deployment is implemented.
 
 ---
 
