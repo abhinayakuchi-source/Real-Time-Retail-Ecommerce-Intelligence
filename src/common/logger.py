@@ -35,13 +35,16 @@ def setup_logging(level: str = "INFO", log_dir: Optional[Union[str, Path]] = Non
     root.addHandler(console)
 
     if log_dir is not None:
-        log_path = Path(log_dir)
-        log_path.mkdir(parents=True, exist_ok=True)
-        file_handler = RotatingFileHandler(
-            log_path / LOG_FILE_NAME, maxBytes=5_000_000, backupCount=3, encoding="utf-8"
-        )
-        file_handler.setFormatter(formatter)
-        root.addHandler(file_handler)
+        try:
+            log_path = Path(log_dir)
+            log_path.mkdir(parents=True, exist_ok=True)
+            file_handler = RotatingFileHandler(
+                log_path / LOG_FILE_NAME, maxBytes=5_000_000, backupCount=3, encoding="utf-8"
+            )
+            file_handler.setFormatter(formatter)
+            root.addHandler(file_handler)
+        except OSError as exc:  # read-only or missing folder (for example on a hosting platform)
+            root.warning("File logging disabled (%s); using console only", type(exc).__name__)
     return root
 
 
